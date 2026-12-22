@@ -2,7 +2,19 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
-## The current, correct version: v29 (22 Dec 2026)
+## v30 (22 Dec 2026): blog authors split between Som and Pratik
+
+Built on `talhive_v29_dec21_v1.zip` (the working version you shared: v28 plus the 3 server edits). Only the 232 blog posts and their 191 root copies change (423 files): 116 posts for Som Nautiyal, 116 for Pratik Mokashi, none under "Talhive".
+
+- `talhive_v30_dec22_v1.zip` is the full site (618 files).
+- `BACKUP_talhive_v30_dec22_v1.zip` is an identical copy.
+- `talhive_v30_changed_files_only_423.zip` holds only the 423 changed files.
+
+## Withdrawn: the v29 files dated 22 Dec
+
+Uploading `talhive_v29_dec22_v1.zip` made the blog pages return 404 on Hostinger, and it was rolled back. The cause is not known. Do not upload the v29 (22 Dec) files. They are kept only for diagnosis. v30 does not include the v29 safety headers, sitemap change, title fixes or US city page change.
+
+## Earlier 22 Dec build (WITHDRAWN, see above): v29
 
 - `talhive_v29_dec22_v1.zip` is the main zip: the complete website, 617 files.
 - `BACKUP_talhive_v29_dec22_v1.zip` is a byte-for-byte identical backup copy.
