@@ -2,6 +2,14 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v33 (22 Dec 2026): blog pages no longer wait for fonts, on top of v32
+
+Built on v32. On the 424 blog pages (232 posts in `blog/`, 191 copies in the main folder and the blog list page) one duplicate, render-blocking Google Fonts request is deleted. The page-friendly (non-blocking) request stays. The 161 city, role and service pages were already fine and are untouched.
+
+- `talhive_v33_dec22_v1.zip` is the full site (618 files). It contains everything in v30, v31 and v32.
+- `BACKUP_talhive_v33_dec22_v1.zip` is an identical copy.
+- `talhive_v33_changed_files_only_436.zip` holds the 436 files that differ from `talhive_v29_dec21_v1.zip` (the shared working version). It is safe whether or not v30, v31 or v32 was uploaded.
+
 ## v32 (22 Dec 2026): US city page data on top of v31
 
 Built on v31. The 10 US city pages (New York, Chicago, Atlanta, Miami, San Francisco, Austin, Los Angeles, Boston, Denver, Seattle) no longer tell Google that Talhive has a local office there. The hidden data now describes a service for companies in that city. Visitors see no difference (10 files).
