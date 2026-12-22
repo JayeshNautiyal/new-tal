@@ -7,6 +7,7 @@ Safe copies of the website zips that were delivered for upload to Hostinger. Thi
 - `talhive_v29_dec22_v1.zip` is the main zip: the complete website, 617 files.
 - `BACKUP_talhive_v29_dec22_v1.zip` is a byte-for-byte identical backup copy.
 - `talhive_v29_changed_files_only_dec22.zip` holds only the 76 files that differ from what is live today (the live site = v28 plus the 3 server edits). Extracting it over the live site gives exactly the full v29.
+- `ROLLBACK_before_v29_live_today_76_files_dec22.zip` holds those same 76 files as they are live today. Extract it over the site to undo v29.
 - `Talhive_Version_History_v19_to_v29.xlsx` lists every version and what changed.
 - `MANIFEST_talhive_v29_dec22_v1.csv` lists every file with its size, SHA-256 fingerprint and where it came from.
 
