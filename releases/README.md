@@ -2,6 +2,14 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v34 (22 Dec 2026): five old addresses redirect to the correct ones, on top of v33
+
+Five pages that opened at two addresses now redirect the old address to the correct one: Loopio, Arya AI and Ketteq case studies, and the Som Nautiyal and Pratik Mokashi author pages. The only file that changes is `.htaccess` (6 lines added).
+
+- `talhive_v34_htaccess_only_redirects.zip` contains only `.htaccess`. Upload it on its own, because `.htaccess` was part of the upload that caused the blog 404 problem. It fits whichever version is live (the file is identical in v26, the shared zip and v33).
+- `ROLLBACK_htaccess_before_redirects.zip` contains the current `.htaccess`. Extract it to undo.
+- `talhive_v34_dec22_v1.zip` is the full site (618 files), everything in v30 to v33 plus the redirects. `BACKUP_talhive_v34_dec22_v1.zip` is an identical copy.
+
 ## v33 (22 Dec 2026): blog pages no longer wait for fonts, on top of v32
 
 Built on v32. On the 424 blog pages (232 posts in `blog/`, 191 copies in the main folder and the blog list page) one duplicate, render-blocking Google Fonts request is deleted. The page-friendly (non-blocking) request stays. The 161 city, role and service pages were already fine and are untouched.
