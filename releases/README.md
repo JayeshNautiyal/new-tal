@@ -2,6 +2,14 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v32 (22 Dec 2026): US city page data on top of v31
+
+Built on v31. The 10 US city pages (New York, Chicago, Atlanta, Miami, San Francisco, Austin, Los Angeles, Boston, Denver, Seattle) no longer tell Google that Talhive has a local office there. The hidden data now describes a service for companies in that city. Visitors see no difference (10 files).
+
+- `talhive_v32_dec22_v1.zip` is the full site (618 files). It contains everything in v30 and v31.
+- `BACKUP_talhive_v32_dec22_v1.zip` is an identical copy.
+- `talhive_v32_changed_files_only_435.zip` holds the 435 files that differ from `talhive_v29_dec21_v1.zip` (the shared working version). It is safe whether or not v30 or v31 was uploaded.
+
 ## v31 (22 Dec 2026): title typo fixes on top of v30
 
 Built on v30 (your shared zip plus the author split). Fixes "Ai Engineers", "A Cto Or Vp", "IDTA and IDTA", "Can a APAC" and "varies by country" in 31 blog posts and their copies, the blog list card and one sentence on the APAC companies page (64 files).
