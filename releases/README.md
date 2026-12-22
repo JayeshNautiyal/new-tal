@@ -2,6 +2,14 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v31 (22 Dec 2026): title typo fixes on top of v30
+
+Built on v30 (your shared zip plus the author split). Fixes "Ai Engineers", "A Cto Or Vp", "IDTA and IDTA", "Can a APAC" and "varies by country" in 31 blog posts and their copies, the blog list card and one sentence on the APAC companies page (64 files).
+
+- `talhive_v31_dec22_v1.zip` is the full site (618 files). It contains everything in v30.
+- `BACKUP_talhive_v31_dec22_v1.zip` is an identical copy.
+- `talhive_v31_changed_files_only_425.zip` holds the 425 files that differ from `talhive_v29_dec21_v1.zip` (the shared working version). It is safe whether or not v30 was uploaded.
+
 ## v30 (22 Dec 2026): blog authors split between Som and Pratik
 
 Built on `talhive_v29_dec21_v1.zip` (the working version you shared: v28 plus the 3 server edits). Only the 232 blog posts and their 191 root copies change (423 files): 116 posts for Som Nautiyal, 116 for Pratik Mokashi, none under "Talhive".
