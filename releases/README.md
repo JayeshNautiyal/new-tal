@@ -2,11 +2,13 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
-## The current, correct version (22 Dec 2026)
+## The current, correct version: v29 (22 Dec 2026)
 
-- `talhive_FINAL_consolidated_dec22.zip` is the main zip: the complete website, 617 files.
-- `BACKUP_talhive_FINAL_consolidated_dec22.zip` is a byte-for-byte identical backup copy.
-- `MANIFEST_talhive_FINAL_consolidated_dec22.csv` lists every file with its size, SHA-256 fingerprint and where it came from.
+- `talhive_v29_dec22_v1.zip` is the main zip: the complete website, 617 files.
+- `BACKUP_talhive_v29_dec22_v1.zip` is a byte-for-byte identical backup copy.
+- `talhive_v29_changed_files_only_dec22.zip` holds only the 76 files that differ from what is live today (the live site = v28 plus the 3 server edits). Extracting it over the live site gives exactly the full v29.
+- `Talhive_Version_History_v19_to_v29.xlsx` lists every version and what changed.
+- `MANIFEST_talhive_v29_dec22_v1.csv` lists every file with its size, SHA-256 fingerprint and where it came from.
 
 It is built from three layers:
 1. v28, as uploaded on 21 Dec (538 files unchanged).
@@ -17,7 +19,7 @@ Left out on purpose (they exist on the server but are not part of the website): 
 
 ## History
 
-`talhive_v19` to `talhive_v28` are older releases kept for history. v27 was withdrawn. A v29 that was built on 22 Dec before the server edits were found was withdrawn and replaced by the consolidated zip above.
+`talhive_v19` to `talhive_v28` are older releases kept for history. v27 was withdrawn. An earlier v29 built on 22 Dec before the server edits were found was withdrawn; the v29 above replaces it.
 
 ## The files in the repository root
 
