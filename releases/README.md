@@ -2,6 +2,19 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v35 (22 Dec 2026): keyword insertions and three cleanups, on top of v34
+
+Built on v34. 42 pages change (44 files, because two articles also have a copy in the main folder).
+
+- 77 keywords from `Talhive_Keyword_Map_Simple_2026-12-22.xlsx` ("Keywords To Add") inserted: 53 new FAQ questions, 14 additions to existing answers, 4 new article headings with a paragraph, 2 extended headings, 2 sentences on pages with no FAQ list, and 4 title tags. Nothing touches an H1 or the text under it. No fee, payment or guarantee wording was added. One row ("pre employment leadership assessment") was skipped because it does not fit that page.
+- Hidden FAQ data removed from `/assessment` and the GCC playbook (they have no visible FAQ).
+- Four role pages: "a Android / a ML / a AI product / a engineering leadership search" corrected to "an ...".
+- Kochi page: one of the two identical "What roles does Talhive recruit for in Kochi?" questions removed.
+
+Files:
+- `talhive_v35_changed_files_only_476.zip` holds the 476 page files that differ from `talhive_v29_dec21_v1.zip` (the shared working version). It does not contain `.htaccess`, which is uploaded separately (see v34).
+- `talhive_v35_dec22_v1.zip` is the full site (618 files), including the v34 `.htaccess` redirects. `BACKUP_talhive_v35_dec22_v1.zip` is an identical copy.
+
 ## v34 (22 Dec 2026): five old addresses redirect to the correct ones, on top of v33
 
 Five pages that opened at two addresses now redirect the old address to the correct one: Loopio, Arya AI and Ketteq case studies, and the Som Nautiyal and Pratik Mokashi author pages. The only file that changes is `.htaccess` (6 lines added).
