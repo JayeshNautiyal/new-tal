@@ -2,6 +2,13 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v37 (23 Dec 2026): llms.txt added, on top of v36
+
+One new file, `llms.txt`: a short plain-text summary of the site for AI tools (52 links, no fee or guarantee wording, ASCII only). No existing file changes.
+
+- `talhive_v37_llms_txt_only.zip` contains only `llms.txt`. Upload it on its own. To undo, delete `llms.txt` from `public_html`.
+- `talhive_v37_dec23_v1.zip` is the full site (619 files), everything up to v36 plus `llms.txt`. `BACKUP_talhive_v37_dec23_v1.zip` is an identical copy.
+
 ## v36 (23 Dec 2026): clean sitemap with 17 pages added, on top of v35
 
 Built on v35. Only `sitemap.xml` changes. The "priority" and "change frequency" lines (ignored by Google) are removed from all 265 entries, the list is sorted A to Z, every existing entry keeps its date, and 17 real pages are added (297 in total): the Legal page, the "all countries" page, the 7 country pages and the 8 single-country "Can a [country] company hire in India?" posts. The 91 country-by-role template posts are not added.
