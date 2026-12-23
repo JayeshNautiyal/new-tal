@@ -2,6 +2,16 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v36 (23 Dec 2026): clean sitemap with 17 pages added, on top of v35
+
+Built on v35. Only `sitemap.xml` changes. The "priority" and "change frequency" lines (ignored by Google) are removed from all 265 entries, the list is sorted A to Z, every existing entry keeps its date, and 17 real pages are added (297 in total): the Legal page, the "all countries" page, the 7 country pages and the 8 single-country "Can a [country] company hire in India?" posts. The 91 country-by-role template posts are not added.
+
+- `talhive_v36_sitemap_only.zip` contains only `sitemap.xml`. It fits whichever version is live (the old sitemap is identical in v26, the shared zip and v35).
+- `ROLLBACK_sitemap_before_v36.zip` contains the previous `sitemap.xml`.
+- `talhive_v36_dec23_v1.zip` is the full site (618 files), everything up to v35 plus the new sitemap. `BACKUP_talhive_v36_dec23_v1.zip` is an identical copy.
+
+After uploading, submit `sitemap.xml` again in Google Search Console (Sitemaps).
+
 ## v35 (22 Dec 2026): keyword insertions and three cleanups, on top of v34
 
 Built on v34. 42 pages change (44 files, because two articles also have a copy in the main folder).
