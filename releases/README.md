@@ -2,6 +2,29 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v38 (24 Dec 2026): the CEO's answers applied, on top of v37
+
+Built on v37. 546 files change: 545 pages (299 + 247 overlap counted once; blog posts also have a copy in the main folder) and `robots.txt`. `.htaccess` is not touched. No page address, redirect or status code changes (tested locally on 1,213 addresses).
+
+What changes (from the CEO's answers sheet):
+- Q1: the "2018 - Operations Begin" timeline on the homepage and About page becomes 2016.
+- Q2/Q3: the invoice summary says the second payment is due when the selected candidate accepts the offer; the final balance is due after the candidate completes 30 days in role (hire and city pages, executive search page, homepage "three stages", fees article).
+- Q4: the 90-day replacement guarantee covers every placement (homepage FAQ, 5 country pages, 12 process boxes).
+- Q5: "senior hires closed" replaces "placements", "closes" and "senior closes" for the 1,200+ figure.
+- Q6: Talhive's own case-study figures say "average time to accepted offer".
+- Q7: one region list, "US, UK, Canada, Europe (including DACH) and APAC" (297 pages; the Readiness Guide pop-up text is shared on 234 of them).
+- India Team Build: pod hires use the same start / offer acceptance / 30 days after joining milestones.
+- Embedded RPO: a monthly engagement fee with a minimum engagement of three months, no separate fee per hire (13 pages).
+- Q12: `robots.txt` gets `Content-Signal: search=yes, ai-input=yes, ai-train=no`.
+
+Not changed: Q8, Q9, Q10, Q11, Q13 (no change needed), the stray `PREVIEW_backend-engineers-india.html`, the 91 template "Can [country] company hire..." posts' own region lines.
+
+Files:
+- `talhive_v38_dec24_v1.zip` is the full site (619 files). `BACKUP_talhive_v38_dec24_v1.zip` is an identical copy.
+- `talhive_v38_changed_files_only_since_v37_546.zip` holds the 546 files that differ from v37. Use it only if v37 (or everything up to v37) is what is live.
+- `talhive_v38_changed_files_only_since_shared_zip_551.zip` holds the 551 files that differ from `talhive_v29_dec21_v1.zip` (the shared working version), without `.htaccess`. It brings a site that is on the shared zip fully up to v38, apart from the `.htaccess` redirects of v34 (upload those separately, see v34).
+- To undo, upload the previous full zip (v37 or the shared zip) again, or restore `robots.txt` and the pages from it.
+
 ## v37 (23 Dec 2026): llms.txt added, on top of v36
 
 One new file, `llms.txt`: a short plain-text summary of the site for AI tools (52 links, no fee or guarantee wording, ASCII only). No existing file changes.
