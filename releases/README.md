@@ -2,6 +2,21 @@
 
 Safe copies of the website zips that were delivered for upload to Hostinger. This folder is not part of the website. Do not upload it.
 
+## v39 (24 Dec 2026): smaller, easier-to-read blog headlines, on top of v38
+
+Built on v38 (the version live after the 24 Dec upload). Only the headline style rule inside the blog pages changes: 423 files (232 blog posts plus their 191 copies in the main folder). No wording, address, link or structured data changes.
+
+- Standard headline: `font-size` 36-68px becomes 28-46px, `line-height` 1.03 becomes 1.1, maximum width 20 characters becomes 36, and balanced line breaks are added so no lone word sits on the last line.
+- Long-title headline (77 posts): 34-54px becomes 26-40px, maximum width 24 characters becomes 40.
+- Result on a 1440 px laptop: posts whose headline takes 4 or more lines go from 90 to 1. On a 390 px phone: from 100 to 57 (very long titles of up to 133 characters).
+
+Files:
+- `talhive_v39_changed_files_only_since_v38_423.zip` holds the 423 changed files. Use it on top of v38.
+- `talhive_v39_dec24_v1.zip` is the full site (619 files). `BACKUP_talhive_v39_dec24_v1.zip` is an identical copy.
+- To undo, upload the v38 full zip (or just the 423 blog files from it) again.
+
+Noted, not changed: 12 posts use a short category label as their only H1 and show the full title as a styled paragraph (the other 220 posts use a real H1 for the title).
+
 ## v38 (24 Dec 2026): the CEO's answers applied, on top of v37
 
 Built on v37. 546 files change: 545 page files (354 distinct pages, because each blog post also has a copy in the main folder; one stray preview file is untouched) and `robots.txt`. `.htaccess` is not touched. No page address, redirect or status code changes (tested locally on 1,213 addresses).
