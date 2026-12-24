@@ -4,7 +4,7 @@ Safe copies of the website zips that were delivered for upload to Hostinger. Thi
 
 ## v38 (24 Dec 2026): the CEO's answers applied, on top of v37
 
-Built on v37. 546 files change: 545 pages (299 + 247 overlap counted once; blog posts also have a copy in the main folder) and `robots.txt`. `.htaccess` is not touched. No page address, redirect or status code changes (tested locally on 1,213 addresses).
+Built on v37. 546 files change: 545 page files (354 distinct pages, because each blog post also has a copy in the main folder; one stray preview file is untouched) and `robots.txt`. `.htaccess` is not touched. No page address, redirect or status code changes (tested locally on 1,213 addresses).
 
 What changes (from the CEO's answers sheet):
 - Q1: the "2018 - Operations Begin" timeline on the homepage and About page becomes 2016.
